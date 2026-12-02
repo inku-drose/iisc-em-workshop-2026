@@ -149,13 +149,18 @@ footer p { margin: 0 0 6px; }
   .scope { position: relative; height: 360px; --w: 82vw; }
   .scope .map { right: calc(var(--w) * -.2 - 16px); top: -6%; }
   .hero { padding-top: 36px; }
-  .hero .top { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px; align-items: start; }
-  .scope { height: 300px; --w: 62vw; }
-  .scope .map { right: calc(var(--w) * -.42); top: 40px; }
+  .hero .top { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px; align-items: center; }
+  .scope { height: 280px; --w: 62vw; }
+  .scope .map { right: calc(var(--w) * -.42); top: 50%; transform: translateY(-50%); -webkit-mask-image: none; mask-image: none; }
+  .hero { padding-block: 28px 28px; }
+  .org { margin-bottom: 10px; }
+  .bigdate { margin: 16px 0 4px; }
+  .facts { margin-top: 12px; gap: 8px 22px; }
+  .tiles { margin-top: 24px; gap: 12px; }
   .links a:not(.btn) { display: none; }
 }
 @media (max-width: 760px) {
-  section { padding-block: 52px; }
+  section { padding-block: 36px; }
   .tiles, .prog, .two, .regs, .faculty, .people { grid-template-columns: minmax(0, 1fr); }
   .two { gap: 32px; }
   .tile { padding: 20px; }
