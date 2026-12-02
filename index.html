@@ -93,6 +93,16 @@ section h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 800; letter-s
 .spk .name { font-weight: 800; font-size: 1.15rem; }
 .spk .org2 { color: var(--teal); font-weight: 600; font-size: 14px; }
 .spk .talk { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.convener { margin-top: 28px; }
+.spk .role { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.conv .photo { width: 120px; height: 120px; }
+.sub-h { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 36px 0 12px; }
+.thanks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.thanks li { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.thanks b { display: block; font-weight: 800; }
+.thanks span { color: var(--teal); font-size: 14px; font-weight: 600; }
+.orgs { margin-top: 0; }
+@media (max-width: 760px) { .thanks { grid-template-columns: minmax(0, 1fr); } }
 .clogo { width: 128px; height: 100px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--line); }
 .spk:has(.clogo) { grid-template-columns: auto minmax(0, 1fr) auto; }
 @media (max-width: 520px) { .spk:has(.clogo) { grid-template-columns: auto minmax(0, 1fr); } .clogo { grid-column: 1 / -1; justify-self: start; width: 104px; height: 80px; } }
@@ -286,14 +296,20 @@ section[id] { scroll-margin-top: 76px; }
 
 <section id="team">
   <div class="wrap">
-    <div class="eyebrow">Organisers</div>
+    <div class="eyebrow">Team</div>
     <h2>Who is running it</h2>
-    <div class="people">
-      <div class="person"><div class="role">Convener</div><div class="who">Prof. Somnath Dutta</div><div class="what">MBU, IISc</div></div>
-      <div class="person"><div class="role">Organiser</div><div class="who">Keerthana H S</div><div class="what">EM Facility Manager</div></div>
-      <div class="person"><div class="role">Organiser</div><div class="who">Drose Ignatious Shane</div><div class="what">Cryo EM Manager</div></div>
+    <div class="convener"><article class="spk conv"><div class="photo" aria-hidden="true"><svg viewBox="0 0 100 100" fill="currentColor"><circle cx="50" cy="36" r="20"/><path d="M8 100c0-26 19-40 42-40s42 14 42 40z"/></svg></div><div><div class="role">Convener</div><div class="name">Prof. Somnath Dutta</div><div class="org2">Molecular Biophysics Unit, IISc</div></div></article></div>
+    <h3 class="sub-h">Special thanks to</h3>
+    <ul class="thanks">
+      <li><b>Prof. Tanweer Hussain</b><span>Developmental Biology and Genetics, IISc</span></li>
+      <li><b>Prof. Aravind Penmatsa</b><span>Molecular Biophysics Unit, IISc</span></li>
+      <li><b>Prof. Vidya Mangala Prasad</b><span>Molecular Biophysics Unit, IISc</span></li>
+    </ul>
+    <h3 class="sub-h">Organisers</h3>
+    <div class="faculty orgs">
+      <article class="spk"><div class="photo" aria-hidden="true"><svg viewBox="0 0 100 100" fill="currentColor"><circle cx="50" cy="36" r="20"/><path d="M8 100c0-26 19-40 42-40s42 14 42 40z"/></svg></div><div><div class="name">Keerthana H S</div><div class="org2">EM Facility Manager</div></div></article>
+      <article class="spk"><div class="photo" aria-hidden="true"><svg viewBox="0 0 100 100" fill="currentColor"><circle cx="50" cy="36" r="20"/><path d="M8 100c0-26 19-40 42-40s42 14 42 40z"/></svg></div><div><div class="name">Drose Ignatious Shane</div><div class="org2">Cryo EM Manager</div></div></article>
     </div>
-    <div class="committee"><b>Organising committee:</b> member names to be announced.</div>
   </div>
 </section>
 
