@@ -140,6 +140,8 @@ footer .wrap { padding-block: 26px 34px; }
 footer p { margin: 0 0 6px; }
 
 @media (max-width: 560px) {
+  .hero h1 { font-size: 1.45rem; }
+  .hero .top > div:first-child { font-size: 13px; }
   .brand small { display: none; }
   .brand b { font-size: 14px; }
 }
@@ -147,7 +149,9 @@ footer p { margin: 0 0 6px; }
   .scope { position: relative; height: 360px; --w: 82vw; }
   .scope .map { right: calc(var(--w) * -.2 - 16px); top: -6%; }
   .hero { padding-top: 36px; }
-  .hero .top { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .hero .top { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px; align-items: start; }
+  .scope { height: 300px; --w: 62vw; }
+  .scope .map { right: calc(var(--w) * -.42); top: 40px; }
   .links a:not(.btn) { display: none; }
 }
 @media (max-width: 760px) {
