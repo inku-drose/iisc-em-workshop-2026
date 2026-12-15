@@ -52,15 +52,17 @@ h1, h2, h3 { text-wrap: balance; line-height: 1.12; margin: 0; }
 .hero h1 { font-size: clamp(2rem, 4.1vw, 3.1rem); }
 .hero h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -.01em; line-height: 1.1; max-width: 15em; }
 .hero h1 em { font-style: normal; color: var(--teal); }
-.bigdate { display: flex; align-items: stretch; gap: 14px; flex-wrap: wrap; margin: 28px 0 6px; }
-.bigdate .d { display: flex; align-items: center; gap: 14px; padding: 12px 20px 12px 14px; background: #fff; border: 1.5px solid var(--teal-bright); border-radius: 16px; }
-.bigdate .num { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.8rem, 7vw, 4.4rem); line-height: 1; letter-spacing: -.03em; color: var(--navy); font-variant-numeric: tabular-nums; }
-.bigdate .txt { display: flex; flex-direction: column; gap: 2px; line-height: 1.15; }
-.bigdate .txt b { font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; color: var(--teal); letter-spacing: .02em; }
-.bigdate .txt span { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.bigdate .txt b, .bigdate .txt span { white-space: nowrap; }
-@media (max-width: 520px) { .bigdate .d { padding: 10px 14px 10px 12px; gap: 10px; } .bigdate .txt b { font-size: 1rem; } .bigdate .txt span { font-size: 11px; letter-spacing: .05em; } .bigdate .num { font-size: 2.6rem; } }
-.bigdate .day { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.bigdate { display: flex; align-items: center; gap: 12px; margin: 28px 0 8px; }
+.bigdate .leaf { position: relative; width: clamp(118px, 15vw, 150px); white-space: nowrap; background: #fff; border-radius: 14px; overflow: hidden; text-align: center; box-shadow: 0 1px 0 rgba(5,34,77,.06), 0 10px 24px -10px rgba(5,34,77,.35); border: 1px solid rgba(5,34,77,.08); }
+.bigdate .leaf .top { background: var(--teal); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 8px 18px 7px; position: relative; }
+.bigdate .leaf .top::before, .bigdate .leaf .top::after { content: ""; position: absolute; top: 50%; margin-top: -2.5px; width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,.55); }
+.bigdate .leaf .top::before { left: 9px; } .bigdate .leaf .top::after { right: 9px; }
+@media (max-width: 520px) { .bigdate .leaf .top { padding: 8px 0 7px; letter-spacing: .1em; } .bigdate .leaf .top::before, .bigdate .leaf .top::after { display: none; } }
+.bigdate .leaf .num { display: block; font-family: var(--font-display); font-weight: 900; font-size: clamp(3.2rem, 7vw, 4.6rem); line-height: 1; letter-spacing: -.04em; color: var(--navy); padding: 10px 0 4px; font-variant-numeric: tabular-nums; }
+.bigdate .leaf .foot { display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 0 0 12px; }
+.bigdate .leaf .foot em { font-style: normal; color: var(--teal); }
+.bigdate .link { flex: 0 0 auto; width: clamp(18px, 5vw, 34px); height: 2px; background: var(--teal-bright); position: relative; border-radius: 2px; }
+.bigdate .link::after { content: ""; position: absolute; right: -1px; top: -4px; width: 8px; height: 8px; border-top: 2px solid var(--teal-bright); border-right: 2px solid var(--teal-bright); transform: rotate(45deg); }
 .facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 18px 0 0; padding: 0; list-style: none; font-size: 15px; }
 .facts li b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
 .facts li span { font-weight: 600; }
@@ -197,9 +199,10 @@ section[id] { scroll-margin-top: 76px; }
         <p class="org">Divisional EM Facility &middot; Division of Biological Sciences &middot; ACCEM</p>
         <p class="pre">Two-Day Workshop on Electron Microscopy</p>
         <h1>Fundamentals and Basics of <em>Cryo-EM &amp; Negative Staining</em></h1>
-        <div class="bigdate" aria-label="11 to 12 January 2027">
-          <div class="d"><span class="num">11</span><span class="txt"><b>January 2027</b><span>Day 1 &middot; Monday</span></span></div>
-          <div class="d"><span class="num">12</span><span class="txt"><b>January 2027</b><span>Day 2 &middot; Tuesday</span></span></div>
+        <div class="bigdate" role="group" aria-label="11 to 12 January 2027">
+          <div class="leaf"><span class="top">Jan 2027</span><span class="num">11</span><span class="foot">Mon &middot; <em>Day 1</em></span></div>
+          <span class="link" aria-hidden="true"></span>
+          <div class="leaf"><span class="top">Jan 2027</span><span class="num">12</span><span class="foot">Tue &middot; <em>Day 2</em></span></div>
         </div>
         <ul class="facts">
           <li><b>Venue</b><span class="tbc">To be confirmed</span></li>
