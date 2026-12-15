@@ -52,7 +52,8 @@ h1, h2, h3 { text-wrap: balance; line-height: 1.12; margin: 0; }
 .hero h1 { font-size: clamp(2rem, 4.1vw, 3.1rem); }
 .hero h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: -.01em; line-height: 1.1; max-width: 15em; }
 .hero h1 em { font-style: normal; color: var(--teal); }
-.bigdate { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin: 28px 0 6px; }
+.bigdate { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin: 28px 0 6px; }
+.bigdate .m .y { margin-left: .45em; padding-left: .45em; border-left: 2px solid var(--teal-bright); color: var(--muted); font-weight: 600; }
 .bigdate .n { font-size: clamp(4rem, 11vw, 7.6rem); font-weight: 800; letter-spacing: -.05em; line-height: .9; font-variant-numeric: tabular-nums; color: var(--navy); }
 .bigdate .n { display: inline-flex; align-items: center; gap: .14em; }
 .bigdate .n i { display: inline-block; width: .28em; height: .045em; min-height: 3px; background: var(--teal-bright); border-radius: 2px; }
@@ -196,7 +197,7 @@ section[id] { scroll-margin-top: 76px; }
         <h1>Fundamentals and Basics of <em>Cryo-EM &amp; Negative Staining</em></h1>
         <div class="bigdate" aria-label="11 to 12 January 2027">
           <span class="n">11<i></i>12</span>
-          <span class="m">January 2027<small>Monday &amp; Tuesday</small></span>
+          <span class="m">January<span class="y">2027</span><small>Monday &amp; Tuesday</small></span>
         </div>
         <ul class="facts">
           <li><b>Venue</b><span class="tbc">To be confirmed</span></li>
