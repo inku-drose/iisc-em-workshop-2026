@@ -54,7 +54,7 @@ h1, h2, h3 { text-wrap: balance; line-height: 1.12; margin: 0; }
 .hero h1 em { font-style: normal; color: var(--teal); }
 .bigdate { display: flex; align-items: center; gap: 12px; margin: 28px 0 8px; }
 .bigdate .leaf { position: relative; width: clamp(118px, 15vw, 150px); white-space: nowrap; background: #fff; border-radius: 14px; overflow: hidden; text-align: center; box-shadow: 0 1px 0 rgba(5,34,77,.06), 0 10px 24px -10px rgba(5,34,77,.35); border: 1px solid rgba(5,34,77,.08); }
-.bigdate .leaf .top { background: var(--teal); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 8px 18px 7px; position: relative; }
+.bigdate .leaf .top { display: block; text-align: center; background: var(--teal); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 8px 18px 7px; position: relative; }
 .bigdate .leaf .top::before, .bigdate .leaf .top::after { content: ""; position: absolute; top: 50%; margin-top: -2.5px; width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,.55); }
 .bigdate .leaf .top::before { left: 9px; } .bigdate .leaf .top::after { right: 9px; }
 @media (max-width: 520px) { .bigdate .leaf .top { padding: 8px 0 7px; letter-spacing: .1em; } .bigdate .leaf .top::before, .bigdate .leaf .top::after { display: none; } }
